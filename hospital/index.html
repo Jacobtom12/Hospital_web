@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediCare General Hospital</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="logo-icon">✚</div>
+    <span class="logo-text">Medi<span>Care</span></span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#doctors">Doctors</a></li>
+    <li><a href="#appointment">Appointment</a></li>
+    <li><a href="#appointment" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-badge">Accredited Excellence in Care</div>
+    <h1>Trusted Care,<br><em>Every Step.</em></h1>
+    <p>MediCare General Hospital brings world-class specialists, advanced diagnostics, and compassionate care together — so your health is always in the best hands.</p>
+    <div class="hero-actions">
+      <a href="#appointment" class="btn-primary">Book Appointment →</a>
+      <a href="#services" class="btn-outline">Our Services</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card-stack">
+      <div class="stat-card">
+        <div class="accent"></div>
+        <div class="num">98%</div>
+        <div class="label">Patient Satisfaction Rate</div>
+      </div>
+      <div class="stat-card">
+        <div class="accent"></div>
+        <div class="num">200+</div>
+        <div class="label">Specialist Physicians</div>
+      </div>
+      <div class="stat-card">
+        <div class="accent"></div>
+        <div class="num">24/7</div>
+        <div class="label">Emergency Services</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item"><div class="big">50K+</div><div class="desc">Patients Served</div></div>
+  <div class="stat-item"><div class="big">35+</div><div class="desc">Specialties</div></div>
+  <div class="stat-item"><div class="big">18</div><div class="desc">Years of Service</div></div>
+  <div class="stat-item"><div class="big">4</div><div class="desc">Campuses</div></div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-header reveal">
+    <div class="section-tag">What We Offer</div>
+    <h2 class="section-title">Hospital Services</h2>
+    <p class="section-sub">From routine check-ups to complex surgeries, our comprehensive departments ensure complete care under one roof.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal" onclick="openModal('cardiology')">
+      <div class="service-icon">❤️</div>
+      <h3>Cardiology</h3>
+      <p>Advanced cardiac diagnostics, interventional procedures, and heart failure management by leading cardiologists.</p>
+      <a href="#" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card reveal" onclick="openModal('neurology')">
+      <div class="service-icon">🧠</div>
+      <h3>Neurology</h3>
+      <p>Comprehensive neurological care including stroke management, epilepsy, and neurodegenerative disease treatment.</p>
+      <a href="#" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card reveal" onclick="openModal('orthopedics')">
+      <div class="service-icon">🦴</div>
+      <h3>Orthopedics</h3>
+      <p>Joint replacement, sports medicine, spine surgery, and trauma care using minimally invasive techniques.</p>
+      <a href="#" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card reveal" onclick="openModal('oncology')">
+      <div class="service-icon">🔬</div>
+      <h3>Oncology</h3>
+      <p>Multidisciplinary cancer care with cutting-edge radiation therapy, chemotherapy, and immunotherapy options.</p>
+      <a href="#" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card reveal" onclick="openModal('pediatrics')">
+      <div class="service-icon">👶</div>
+      <h3>Pediatrics</h3>
+      <p>Compassionate healthcare for infants, children, and adolescents in a warm, child-friendly environment.</p>
+      <a href="#" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card reveal" onclick="openModal('radiology')">
+      <div class="service-icon">🩻</div>
+      <h3>Radiology</h3>
+      <p>State-of-the-art MRI, CT, PET scans and ultrasound with rapid reporting from expert radiologists.</p>
+      <a href="#" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card reveal" onclick="openModal('maternity')">
+      <div class="service-icon">🤰</div>
+      <h3>Maternity</h3>
+      <p>Complete obstetric and neonatal care with private birthing suites and specialist midwifery support.</p>
+      <a href="#" class="service-link">Learn more →</a>
+    </div>
+    <div class="service-card reveal" onclick="openModal('emergency')">
+      <div class="service-icon">🚑</div>
+      <h3>Emergency & Trauma</h3>
+      <p>Round-the-clock emergency care with rapid triage, trauma bays, and a dedicated resuscitation team.</p>
+      <a href="#" class="service-link">Learn more →</a>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors">
+  <div class="doctors-header reveal">
+    <div>
+      <div class="section-tag">Our Experts</div>
+      <h2 class="section-title">Meet Our Specialists</h2>
+    </div>
+    <a href="#appointment" class="btn-primary" style="white-space:nowrap">Book a Consultation →</a>
+  </div>
+  <div class="doctors-grid">
+    <div class="doctor-card reveal">
+      <div class="doctor-img">👨‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Arjun Mehta</h3>
+        <div class="specialty">CARDIOLOGIST</div>
+        <div class="experience">⭐ 18 years experience</div>
+        <div class="availability">
+          <span class="day-tag">Mon</span>
+          <span class="day-tag">Wed</span>
+          <span class="day-tag">Fri</span>
+        </div>
+      </div>
+    </div>
+    <div class="doctor-card reveal">
+      <div class="doctor-img">👩‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Priya Nair</h3>
+        <div class="specialty">NEUROLOGIST</div>
+        <div class="experience">⭐ 14 years experience</div>
+        <div class="availability">
+          <span class="day-tag">Tue</span>
+          <span class="day-tag">Thu</span>
+          <span class="day-tag">Sat</span>
+        </div>
+      </div>
+    </div>
+    <div class="doctor-card reveal">
+      <div class="doctor-img">👨‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Ravi Sharma</h3>
+        <div class="specialty">ORTHOPEDIC SURGEON</div>
+        <div class="experience">⭐ 22 years experience</div>
+        <div class="availability">
+          <span class="day-tag">Mon</span>
+          <span class="day-tag">Tue</span>
+          <span class="day-tag">Thu</span>
+        </div>
+      </div>
+    </div>
+    <div class="doctor-card reveal">
+      <div class="doctor-img">👩‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Sneha Kapoor</h3>
+        <div class="specialty">ONCOLOGIST</div>
+        <div class="experience">⭐ 16 years experience</div>
+        <div class="availability">
+          <span class="day-tag">Wed</span>
+          <span class="day-tag">Fri</span>
+          <span class="day-tag">Sat</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section id="appointment">
+  <div class="appointment-wrap">
+    <div class="appt-left reveal">
+      <div class="section-tag" style="color:var(--teal-light)">Schedule a Visit</div>
+      <h2 class="section-title">Book Your Appointment</h2>
+      <p class="section-sub">Easily schedule a consultation with our specialists. We offer flexible timings to fit your busy schedule.</p>
+      <div class="appt-features">
+        <div class="appt-feature">
+          <div class="feature-dot">📅</div>
+          <div>
+            <h4>Flexible Scheduling</h4>
+            <p>Choose from morning, afternoon, or evening slots across weekdays and weekends.</p>
+          </div>
+        </div>
+        <div class="appt-feature">
+          <div class="feature-dot">🔔</div>
+          <div>
+            <h4>Instant Confirmation</h4>
+            <p>Receive an immediate confirmation and reminder via SMS and email.</p>
+          </div>
+        </div>
+        <div class="appt-feature">
+          <div class="feature-dot">💬</div>
+          <div>
+            <h4>Pre-appointment Support</h4>
+            <p>Our care coordinators are available to answer your questions beforehand.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="appt-form reveal">
+      <h3>Request Appointment</h3>
+      <p class="form-note">Fill in your details and we'll confirm within 2 hours.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" id="fname" placeholder="Ravi">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" id="lname" placeholder="Kumar">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="you@email.com">
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="phone" placeholder="+91 98765 43210">
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Department</label>
+          <select id="dept">
+            <option value="">Select...</option>
+            <option>Cardiology</option>
+            <option>Neurology</option>
+            <option>Orthopedics</option>
+            <option>Oncology</option>
+            <option>Pediatrics</option>
+            <option>Radiology</option>
+            <option>Maternity</option>
+            <option>Emergency</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Date</label>
+          <input type="date" id="date">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Additional Notes (optional)</label>
+        <textarea id="notes" placeholder="Briefly describe your concern..."></textarea>
+      </div>
+      <button class="form-submit" onclick="submitForm()">Confirm Appointment</button>
+      <div class="success-msg" id="successMsg">✅ Appointment requested! We'll contact you shortly.</div>
+    </div>
+  </div>
+</section>
+
+<!-- EMERGENCY BAR -->
+<div class="emergency-bar">
+  <div class="em-left">
+    <div class="em-icon">🚨</div>
+    <div class="em-text">
+      <h4>24/7 Emergency Services</h4>
+      <p>Our trauma team is always ready. Don't hesitate to call.</p>
+    </div>
+  </div>
+  <a href="tel:+911800MEDICARE" class="em-number">📞 1800-MEDICARE</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">✚</div>
+        <span class="logo-text">Medi<span>Care</span></span>
+      </a>
+      <p>Delivering compassionate, evidence-based healthcare since 2006. Accredited by the National Accreditation Board for Hospitals.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#">Cardiology</a></li>
+        <li><a href="#">Neurology</a></li>
+        <li><a href="#">Orthopedics</a></li>
+        <li><a href="#">Oncology</a></li>
+        <li><a href="#">Pediatrics</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Hospital</h5>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Doctors</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Research</a></li>
+        <li><a href="#">News</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="#">📍 123 Healing Avenue, Chennai</a></li>
+        <li><a href="tel:+911800MEDICARE">📞 1800-MEDICARE</a></li>
+        <li><a href="mailto:care@medicare.in">✉️ care@medicare.in</a></li>
+        <li><a href="#">🕐 24 / 7 Open</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 MediCare General Hospital. All rights reserved.</p>
+    <div style="display:flex;gap:1.5rem">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModalBtn()">✕</button>
+    <div class="modal-icon" id="modalIcon"></div>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <div class="modal-hours" id="modalHours"></div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
